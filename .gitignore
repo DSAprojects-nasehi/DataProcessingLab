@@ -1,0 +1,32 @@
+# Build outputs
+[Bb]in/
+[Oo]bj/
+
+# Rider
+.idea/
+*.sln.iml
+*.DotSettings.user
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Test results
+[Tt]est[Rr]esult*/
+*.trx
+coverage/
+
+# Logs
+*.log
+
+# NuGet packages
+*.nupkg
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Local configuration and secrets
+*.local.json
+secrets.json
